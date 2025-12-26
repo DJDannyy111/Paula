@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Paula - Nuestro Rincón Especial</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contenido-style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+</head>
+<body class="pagina-contenido">
+    <!-- Botón para volver atrás -->
+    <a href="index.html" class="btn-volver">
+        <i class="fas fa-arrow-left"></i>
+        <span>Volver al inicio</span>
+    </a>
+
+    <!-- REPRODUCTOR DE MÚSICA FIJO EN LATERAL -->
+    <div class="reproductor-lateral">
+        <div class="reproductor-cabecera">
+            <h3><i class="fas fa-music"></i> Nuestra Canción</h3>
+            <button class="btn-minimizar" id="btn-minimizar-musica">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+        
+        <div class="reproductor-contenido" id="contenido-musica">
+            <!-- Portada de la canción -->
+            <div class="portada-lateral">
+                <div class="disco-lateral" id="disco-lateral">
+                    <div class="disco-centro-lateral">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                </div>
+                <div class="info-cancion-lateral">
+                    <h4 id="titulo-cancion-lateral">Canción Especial</h4>
+                    <p id="artista-cancion-lateral">Para Paula</p>
+                </div>
+            </div>
+            
+            <!-- Barra de progreso -->
+            <div class="barra-progreso-lateral">
+                <div class="progreso-lateral" id="progreso-lateral"></div>
+            </div>
+            
+            <!-- Tiempo -->
+            <div class="tiempo-lateral">
+                <span id="tiempo-actual-lateral">0:00</span>
+                <span id="tiempo-total-lateral">0:00</span>
+            </div>
+            
+            <!-- Controles -->
+            <div class="controles-lateral">
+                <button class="btn-control-lateral" id="btn-anterior-lateral">
+                    <i class="fas fa-step-backward"></i>
+                </button>
+                
+                <button class="btn-control-lateral btn-principal-lateral" id="btn-play-pause-lateral">
+                    <i class="fas fa-play" id="icono-play-lateral"></i>
+                </button>
+                
+                <button class="btn-control-lateral" id="btn-siguiente-lateral">
+                    <i class="fas fa-step-forward"></i>
+                </button>
+                
+                <button class="btn-control-lateral" id="btn-volumen-lateral">
+                    <i class="fas fa-volume-up" id="icono-volumen-lateral"></i>
+                </button>
+            </div>
+            
+            <!-- Control de volumen -->
+            <div class="volumen-lateral">
+                <input type="range" 
+                       id="control-volumen-lateral" 
+                       min="0" 
+                       max="100" 
+                       value="70">
+            </div>
+            
+            <!-- Lista de reproducción (colapsable) -->
+            <div class="lista-reproduccion-lateral">
+                <div class="cancion-item-lateral activa" data-src="assets/musica/cancion-especial.mp3">
+                    <i class="fas fa-play"></i>
+                    <span>Canción Especial</span>
+                </div>
+                <!-- Añade más canciones si quieres -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Contenido principal -->
+    <div class="contenedor-principal">
+        <!-- Cabecera -->
+        <header class="cabecera">
+            <h1 class="titulo-contenido">
+                <i class="fas fa-heart"></i>
+                Para Paula
+                <i class="fas fa-heart"></i>
+            </h1>
+            <p class="lema">Un espacio creado con todo mi cariño, solo para ti</p>
+        </header>
+
+        <!-- Sección de la foto -->
+        <section class="seccion seccion-foto">
+            <div class="contenedor-titulo-seccion">
+                <h2>
+                    <i class="fas fa-star"></i>
+                    Una chica increíble
+                </h2>
+            </div>
+            
+            <div class="contenedor-foto-central">
+                <!-- Foto reducida -->
+                <div class="marco-foto-reducido">
+                    <div class="foto-paula-contenedor">
+                        <img src="/Img/perfil.PNG" 
+                             alt="Paula" 
+                             class="foto-paula"
+                             id="foto-paula">
+                        <div class="reflejo-foto"></div>
+                    </div>
+                    
+                    <!-- Efectos decorativos -->
+                    <div class="decoracion-foto">
+                        <div class="flor flor-1">🌸</div>
+                        <div class="flor flor-2">🌺</div>
+                        <div class="flor flor-3">💮</div>
+                    </div>
+                </div>
+                
+                <!-- Parrafo debajo de la foto -->
+                <div class="parrafo-foto">
+                    <p class="texto-descripcion">
+                        Bueno antes que nada, perdoname si hay errores tipograficos o de ortografia, pero jajaja... estoy en proceso, quiero que esta pagina sea perfecta para ti aunque con mi toque artistico, quiero desaarte una Feliz Navidad, quiero hacer que te sientas especial, porque lo eres, quiero darte algo que no hayas recibido jamas y quiero darte algo que jamas he brindado y que mejor que hacerte una pagina web para que todo lo que siento quede tautado en este espacio digital. Quiero que sepas que cada vez que veo esta foto, en cada mensaje me recuerda lo increíble que eres. Tu sonrisa y tu mirada tiene una chispa especial que me encanta. Eres una persona maravillosa, llena de cualidades que transcienden la belleza como la bondad, tu inteligencia y tu sentido del humor hacen que cada momento contigo sea único y especial. Apenas estoy conociendo quien es Paula, quien es esa Mavis, se que es una mujer maravillosa, que me hace sonreir no solo a mi sino que a Mia tambien.
+                    </p>
+                    <div class="firma-parrafo">
+                        <span class="linea-firma"></span>
+                        <span class="nombre-firma">Daniel Cohen</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección del video (escena de película) -->
+        <section class="seccion seccion-video">
+            <div class="contenedor-titulo-seccion">
+                <h2>
+                    <i class="fas fa-film"></i>
+                    Una Escena Especial
+                </h2>
+                <p class="subtitulo-seccion">Esta escena me recuerda a nosotros</p>
+            </div>
+            
+            <div class="contenedor-video-especial">
+                <!-- Video -->
+                <div class="video-wrapper">
+                    <div class="marco-video">
+                        <video 
+                               class="video-pelicula" 
+                               id="video-especial"
+                               poster="/Img/poster.PNG"
+                               controls
+                               preload="metadata">
+                            <source src="/video.mp4" type="video/mp4">
+                            
+                        </video>
+                    </div>
+
+                    
+                    
+                    <!-- Descripción del video -->
+                    <div class="descripcion-video">
+                        <h3>¿Por qué esta escena?</h3>
+                        <p>
+                            Quiero compartir este tramo de la pelicula porque nunca  me habia sentido tan representado en alguna situacion de mi vida como en esta escena. Me recuerda a nosotros por la forma en que los personajes se olvidan completamente de la situacion que los rodea y se centran el uno en el otro, mostrando una conexión profunda, llena de ternura y complicidad que es exactamente como me siento cuando estoy contigo.
+                        </p>
+                        <div class="tags-video">
+                            <span class="tag">Increiblemente Romántico</span>
+                            <span class="tag">Demasiado Especial</span>
+                            <span class="tag">En Resumen: Bofffff</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección del carrusel -->
+        <section class="seccion seccion-carrusel">
+            <div class="contenedor-titulo-seccion">
+                <h2>
+                    <i class="fas fa-images"></i>
+                    Momentos Especiales
+                </h2>
+                <p class="subtitulo-seccion">Ya que no hemos compartido, si quiero que imagenes cada escena y pienses en mi</p>
+            </div>
+            
+            <div class="contenedor-carrusel">
+                <!-- Swiper Carrusel -->
+                <div class="swiper miSwiper">
+                    <div class="swiper-wrapper">
+                        <!-- Slide 1 -->
+                        <div class="swiper-slide">
+                            <div class="carrusel-item">
+                                <div class="imagen-carrusel-contenedor">
+                                    <img src="/Img/tercera.PNG" 
+                                         alt="Momento 1"
+                                         class="imagen-carrusel">
+                                    <div class="numero-slide">01</div>
+                                </div>
+                                <div class="descripcion-carrusel">
+                                    <h3>Momentos</h3>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Slide 2 -->
+                        <div class="swiper-slide">
+                            <div class="carrusel-item">
+                                <div class="imagen-carrusel-contenedor">
+                                    <img src="/Img/segunda.PNG" 
+                                         alt="Momento 2"
+                                         class="imagen-carrusel">
+                                    <div class="numero-slide">02</div>
+                                </div>
+                                <div class="descripcion-carrusel">
+                                    <h3>Aun sin</h3>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Slide 3 -->
+                        <div class="swiper-slide">
+                            <div class="carrusel-item">
+                                <div class="imagen-carrusel-contenedor">
+                                    <img src="/Img/priemra.PNG" 
+                                         alt="Momento 3"
+                                         class="imagen-carrusel">
+                                    <div class="numero-slide">03</div>
+                                </div>
+                                <div class="descripcion-carrusel">
+                                    <h3>Compartir</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Navegación del carrusel -->
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de párrafo final -->
+        <section class="seccion seccion-parrafo-final">
+            <div class="contenedor-parrafo-final">
+                <div class="icono-parrafo">
+                    <i class="fas fa-heart"></i>
+                </div>
+                
+                <h2 class="titulo-parrafo-final">Un Mensaje Final</h2>
+                
+                <div class="texto-parrafo-final">
+                    <p>
+                        Este regalo digital es algo sencillo, ya que comprendo toda la situacion tal vez en este momento no es apropiado hacer intercambio de regalos materiales, pero queria que tuvieras algo especial que reflejara lo mucho que significas para mi. Cada detalle de esta página ha sido pensado con mucho cariño, desde la selección de colores hasta la música que nos conecta. Espero que al navegar por este sitio sientas todo el amor y la dedicación que he puesto en él; no se si escuchaste mis mensajes... pero quiero que sepas que me importas mucho, muchisimo.
+                    </p>
+                    
+                    <p>
+                        Para finalizar espero que hayas disfrutado todo este mini recorrido de algunos aspectos que nos conectan, que nos hace recordar al otro; y en resumen decirte que eres una persona maravillosa, una mama que no conozco en esa faceta pero que debe ser espectacular, una mujer increible tanto por dentro como por fuera, una persona que me hace sonreir y sentir mariposas en el estomago con cada mirada, con cada palabra y con cada gesto. Espero que confies en que no hay Chat GPT. Y espero que me disculpes por cualquier mal sentimiento que te pude haber hecho sentir. Gracias por brindarme lo mejor de ti.
+                    </p>
+                    
+                    <div class="despedida">
+                        <p class="texto-despedida">Con todo mi cariño,</p>
+                        <p class="nombre-despedida">Daniel Cohen</p>
+                        <div class="corazon-despedida">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="contenedor-footer">
+                <div class="corazones-footer">
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                </div>
+                
+                <p class="texto-footer">
+                    Hecho con mucho amor para Mavis Summer Vanessa Paula Cohen
+                </p>
+                
+                <p class="fecha-footer">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span id="fecha-actual"></span>
+                </p>
+                
+                <div class="enlaces-footer">
+                    <a href="index.html" class="enlace-footer">
+                        <i class="fas fa-home"></i>
+                        Volver al inicio
+                    </a>
+                    <button class="enlace-footer" id="btn-mensaje-secreto">
+                        <i class="fas fa-lock"></i>
+                        Mensaje secreto
+                    </button>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Reproductor de audio -->
+    <audio id="audio-player">
+        <source src="/Musica/The Fate of Ophelia.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+
+    <!-- Overlay para mensajes -->
+    <div class="overlay-mensaje" id="overlay-mensaje">
+        <div class="contenedor-mensaje-overlay">
+            <div class="mensaje-overlay-contenido">
+                <button class="btn-cerrar-overlay" id="btn-cerrar-overlay">
+                    <i class="fas fa-times"></i>
+                </button>
+                <h3 id="titulo-overlay">Mensaje Secreto</h3>
+                <p id="texto-overlay"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script src="contenido-script.js"></script>
+</body>
+</html>

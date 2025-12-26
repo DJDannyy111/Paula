@@ -1,0 +1,110 @@
+/* ===== ESTILOS DE EMERGENCIA PARA INDEX.HTML ===== */
+
+/* RESET COMPLETO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FONDO Y BODY - ESTO DEBE FUNCIONAR SI O SI */
+body.pagina-entrada {
+    background: linear-gradient(135deg, 
+        #fce4ec 0%, 
+        #f8bbd0 25%, 
+        #f48fb1 50%, 
+        #f06292 75%, 
+        #ec407a 100%) !important;
+    color: white !important;
+    font-family: 'Poppins', sans-serif !important;
+    min-height: 100vh !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+/* MENSAJE DE PRUEBA - Deberías ver esto en verde */
+.prueba-conexion {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    background: green;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    z-index: 9999;
+    font-size: 14px;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor-entrada {
+    text-align: center;
+    max-width: 800px;
+    padding: 40px 20px;
+    position: relative;
+    z-index: 2;
+}
+
+/* CORAZÓN PRINCIPAL - ESTO DEBE VERSE */
+.corazon-principal {
+    font-size: 8rem;
+    color: #ffebee;
+    margin-bottom: 30px;
+    cursor: pointer;
+    animation: latido 2s infinite;
+}
+
+@keyframes latido {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+/* TÍTULO - ESTO DEBE VERSE ROSA/AMARILLO */
+.titulo-entrada {
+    font-family: 'Dancing Script', cursive;
+    font-size: 4rem;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.titulo-entrada .nombre-destacado {
+    color: #ffeb3b;
+    font-size: 5rem;
+    text-shadow: 3px 3px 0 #e91e63;
+}
+
+/* BOTÓN - ESTO DEBE VERSE ROSA */
+.btn-entrada {
+    display: inline-block;
+    background: linear-gradient(45deg, #e91e63, #9c27b0);
+    color: white;
+    text-decoration: none;
+    padding: 20px 40px;
+    border-radius: 50px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 20px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.btn-entrada:hover {
+    transform: translateY(-5px);
+}
+
+/* ESTILOS MÍNIMOS PARA VER QUE FUNCIONA */
+.subtitulo-entrada {
+    font-size: 1.3rem;
+    margin: 20px 0;
+}
+
+.instruccion {
+    margin-top: 30px;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
